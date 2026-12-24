@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hover Translate for YouTube™</title>
+    <style>
+      body { box-sizing: border-box; width: 380px; margin: 0 auto; padding: 24px; font: 15px/1.5 system-ui, sans-serif; color: #111; background: #fff; }
+      h1 { margin: 0 0 12px; font-size: 19px; }
+      button { padding: 8px 16px; border: 1px solid #111; border-radius: 6px; font: inherit; color: #111; background: #ffe66d; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <h1>Send subtitles to Google Translate?</h1>
+    <p>When a YouTube video loads its subtitles, this extension sends <strong>all of that video's subtitle text</strong> to Google Translate, including lines you never hover.</p>
+    <p>It does not send your name, account or watch history, and its developer receives nothing. As with any web request, Google can see your IP address.</p>
+    <p id="status" role="status"></p>
+    <button id="toggle" type="button"></button>
+    <script src="consent.js"></script>
+  </body>
+</html>
