@@ -8,10 +8,11 @@
 
 Hover a subtitle on YouTube and its translation appears just above it.
 
-- Any language is translated to English. English is translated to Dutch.
+Other languages become English. English becomes Dutch.
+
 - Point at a word to highlight it and its match in the translation.
+- Lines are translated ahead, so you rarely wait for one.
 - Works with uploaded and auto-generated subtitles.
-- Subtitles are translated ahead, so there is little or no waiting.
 
 The video needs subtitles, and they must be turned on.
 
@@ -19,7 +20,7 @@ Privacy: once you allow it, the subtitle text of the videos you open is sent to 
 
 YouTube is a trademark of Google LLC. Use of this trademark is subject to Google Permissions. This extension is not made or endorsed by Google.
 
-Screenshot: Sintel, (c) Blender Foundation, durian.blender.org, CC BY 3.0.
+Screenshots: Sintel, (c) Blender Foundation, durian.blender.org, CC BY 3.0.
 
 # Privacy tab
 
