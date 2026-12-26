@@ -1,3 +1,5 @@
+<p align="center"><img src="extension/icons/icon128.png" width="96" height="96" alt="youtube-hover-translate icon"></p>
+
 <div align="center">
 
 ![Hover Translate: point at a subtitle](store/promo-marquee.png)
