@@ -5,7 +5,8 @@
 # Hover Translate for YouTube™
 
 Hover a subtitle and its translation appears just above it.<br>
-Other languages become English. English becomes Dutch.
+Pick your language from the extension's icon.<br>
+Out of the box: other languages become English, and English becomes Dutch.
 
 **[Add to Chrome](https://chromewebstore.google.com/detail/hover-translate-for-youtu/bhdpceiemlghofinmapjadpioniddjie)** · [Privacy](PRIVACY.md)
 
