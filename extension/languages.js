@@ -7,6 +7,8 @@ const DEFAULT_LANGUAGES = { to: "en", fallback: "nl" };
 
 // Sources name one language differently: zh-Hant and zh-TW, iw and he.
 function sameLanguage(a, b) {
-  const [first, second] = [a, b].map((code) => new Intl.Locale(code).maximize());
+  // YouTube can append a track id ("en-nP7-2PuUl7o"), which Intl.Locale rejects.
+  const tag = /^[a-z]+(-([A-Z][a-z]{3}|[A-Z]{2}))?(?![^-])/;
+  const [first, second] = [a, b].map((code) => new Intl.Locale(code.match(tag)?.[0] ?? code).maximize());
   return first.language === second.language && first.script === second.script;
 }
