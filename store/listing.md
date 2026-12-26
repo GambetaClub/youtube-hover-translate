@@ -6,17 +6,30 @@
 
 **Description**
 
-Hover a subtitle on YouTube and its translation appears just above it.
+Understand any YouTube subtitle by pointing at it.
 
-Subtitles are translated into the language you choose (English by default). Subtitles already in that language are translated into your second choice (Dutch by default). Click the extension's icon to choose.
+Hover a line and its translation appears right above it, in your language. No second subtitle track cluttering the screen, no copy and paste, no leaving the video.
 
-- Point at a word to highlight it and its match in the translation.
-- Lines are translated ahead, so you rarely wait for one.
-- Works with uploaded and auto-generated subtitles.
+★ WHY YOU'LL LIKE IT
+➤ Only when you want it: listen and read first, hover when you are stuck
+➤ Word matching: point at a word and it lights up in both lines
+➤ No waiting: lines are translated ahead of the video
+➤ 44 languages to translate into
+➤ Works with uploaded and auto-generated subtitles
 
-The video needs subtitles, and they must be turned on.
+★ HOW IT WORKS
+1. Click the extension's icon, allow translation and pick your language.
+2. Play a YouTube video and turn subtitles on.
+3. Rest your mouse on a subtitle.
 
-Privacy: once you allow it, the subtitle text of the videos you open is sent to Google Translate, including lines you do not hover. The developer receives nothing. Click the extension's icon to turn it off.
+★ MADE FOR LANGUAGE LEARNERS
+Watch in the language you are learning and check only the lines you miss. Out of the box, other languages become English, and English becomes Dutch. Change either one in the popup.
+
+★ PRIVACY
+Nothing is sent until you allow it. After that, the subtitle text of the videos you open is sent to Google Translate, including lines you do not hover. The developer receives nothing: no account, no analytics, no ads. Turn it off any time from the extension's icon.
+
+★ OPEN SOURCE
+https://github.com/GambetaClub/youtube-hover-translate
 
 YouTube is a trademark of Google LLC. Use of this trademark is subject to Google Permissions. This extension is not made or endorsed by Google.
 

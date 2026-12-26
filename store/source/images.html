@@ -2,23 +2,33 @@
 <html lang="en"><meta charset="utf-8"><title>Store images</title>
 <style>
 *{box-sizing:border-box;margin:0}
-body{background:#ffe66d;color:#16181d;font-family:"Avenir Next",sans-serif;overflow:hidden}
-section{display:none;position:relative;width:100vw;height:100vh;overflow:hidden}
+body{background:#101115;color:#fff;font-family:"Avenir Next",sans-serif;overflow:hidden}
+section{display:none;position:relative;width:100vw;height:100vh;overflow:hidden;background:radial-gradient(ellipse 90% 60% at 50% 0,#2b2a22 0,#101115 70%)}
 section:target{display:block}
-h1{font-weight:700;font-size:66px;line-height:1.05;letter-spacing:-.02em}
-p{font-weight:500;font-size:28px;line-height:1.35}
-.head{position:absolute;left:56px;right:56px;top:52px}
-.head p{margin-top:12px}
-.shot{position:absolute;left:56px;width:1168px;top:247px;height:497px;background:center/cover;border-radius:12px}
+h1{font-weight:700;font-size:80px;line-height:1.12;letter-spacing:-.025em}
+h1 b{background:#ffe66d;color:#16181d;border-radius:10px;padding:0 .16em}
+p{font-weight:500;font-size:30px;line-height:1.4;color:#c9cad1}
+.head{position:absolute;left:40px;right:40px;top:44px;text-align:center}
+.head p{margin-top:14px}
+.shot{position:absolute;left:56px;width:1168px;top:252px;height:492px;background-repeat:no-repeat;border-radius:18px;box-shadow:0 0 0 1px #ffffff26,0 30px 70px #000a}
 .line{display:table;padding:.12em .38em;background:#16181d;color:#fff;font-family:Roboto,Arial,sans-serif;white-space:nowrap}
 .line.to{color:#ffe66d;margin-bottom:.16em}
 .line b{font-weight:inherit;background:#ffe66d;color:#16181d;padding:0 .08em}
 .brand{display:flex;align-items:center;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:14px;width:600px;margin-top:36px}
+.chips span{font-size:28px;font-weight:600;padding:8px 20px;border-radius:40px;background:#ffffff14}
+.chips span:first-child{background:#ffe66d;color:#16181d}
+.side{position:absolute;left:64px;width:600px;top:50%;translate:0 -50%}
+.side h1{font-size:60px}
+.brand img{filter:drop-shadow(0 0 1.5px #ffe66d99)}
+.side p{margin-top:24px}
+.card{position:absolute;right:56px;border-radius:18px;box-shadow:0 30px 70px #000a}
 </style>
-<section id="s1"><div class="head"><h1>Hover a subtitle. Read it in English.</h1><p>Already in English? You get Dutch.</p></div><div class="shot" style="background-image:url(en-7.jpg)"></div></section>
-<section id="s2"><div class="head"><h1>Point at a word to find its match.</h1><p>The same word lights up in both lines.</p></div><div class="shot" style="background-image:url(en-1.jpg);background-size:200%;background-position:50% 74%"></div></section>
-<section id="s3"><div class="head"><h1>Spanish subtitles, read in English.</h1><p>Other languages work the same way.</p></div><div class="shot" style="background-image:url(es-2.jpg)"></div></section>
-<section id="s4"><div class="head" style="top:190px;right:670px"><h1>Nothing is sent until you allow it.</h1><p style="margin-top:24px">Then subtitle text goes to Google Translate. The developer receives nothing.</p><p style="margin-top:24px">Turn it off from the extension’s icon.</p></div><img src="consent.png" alt="" style="position:absolute;right:56px;top:139px;width:558px;border-radius:12px"></section>
+<section id="s1"><div class="head"><h1>Hover a subtitle. <b>Get it.</b></h1><p>The translation appears right above the line, on YouTube.</p></div><div class="shot" style="background-image:url(en-7.jpg);background-size:185%;background-position:50% 83%"></div></section>
+<section id="s2"><div class="head"><h1>Point at a word. <b>See its match.</b></h1><p>The same word lights up in both lines.</p></div><div class="shot" style="background-image:url(en-1.jpg);background-size:200%;background-position:50% 76%"></div></section>
+<section id="s3"><div class="head"><h1>Spanish in. <b>English out.</b></h1><p>Learn from the videos you already watch.</p></div><div class="shot" style="background-image:url(es-2.jpg);background-size:185%;background-position:50% 83%"></div></section>
+<section id="s4"><div class="side"><h1>Translate into<br><b>your language.</b></h1><div class="chips"><span>English</span><span>Nederlands</span><span>Español</span><span>Français</span><span>Deutsch</span><span>Português</span><span>Italiano</span><span>日本語</span><span>한국어</span><span>中文</span><span>हिन्दी</span><span>العربية</span></div><p>44 to choose from, in the extension’s popup.</p></div><div class="card" style="top:238px;width:500px;height:324px;background:url(consent.png) 0 -312px/100% no-repeat #fff"></div></section>
+<section id="s5"><div class="side" style="width:580px"><h1>Nothing is sent<br><b>until you allow it.</b></h1><p>Then subtitle text goes to Google Translate. The developer receives nothing.</p><p>Turn it off any time from the extension’s icon.</p></div><img class="card" src="consent.png" alt="" style="top:42px;width:532px"></section>
 <section id="tile"><div style="position:absolute;left:32px;top:44px;font-size:35px"><div class="line to">Wijs een <b>ondertitel</b> aan</div><div class="line">Point at a <b>subtitle</b></div></div><div class="brand" style="position:absolute;left:32px;bottom:34px;font-size:25px;gap:14px"><img src="logo.svg" alt="" width="56">Hover Translate</div></section>
 <section id="marquee"><div class="brand" style="position:absolute;left:72px;top:64px;font-size:40px;gap:20px"><img src="logo.svg" alt="" width="84">Hover Translate</div><div style="position:absolute;left:72px;bottom:72px;font-size:98px"><div class="line to">Wijs een <b>ondertitel</b> aan</div><div class="line">Point at a <b>subtitle</b></div></div></section>
 </html>

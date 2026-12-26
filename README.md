@@ -4,21 +4,34 @@
 
 # Hover Translate for YouTube™
 
-Hover a subtitle and its translation appears just above it.<br>
-Pick your language from the extension's icon.<br>
-Out of the box: other languages become English, and English becomes Dutch.
+**Understand any YouTube subtitle by pointing at it.**
 
-**[Add to Chrome](https://chromewebstore.google.com/detail/hover-translate-for-youtu/bhdpceiemlghofinmapjadpioniddjie)** · [Privacy](PRIVACY.md)
+[![Chrome Web Store version](https://img.shields.io/chrome-web-store/v/bhdpceiemlghofinmapjadpioniddjie?style=for-the-badge&logo=googlechrome&logoColor=white&label=Add%20to%20Chrome&color=16181d)](https://chromewebstore.google.com/detail/hover-translate-for-youtu/bhdpceiemlghofinmapjadpioniddjie)
+
+[How it works](#how-it-works) · [Features](#features) · [Install](#install) · [Privacy](PRIVACY.md)
+
+![A Dutch translation above an English subtitle on YouTube](store/screenshot-1.png)
 
 </div>
 
-![Hovering an English subtitle shows the Dutch translation above it](store/screenshot-1.png)
+## How it works
 
-Point at a word to highlight it and its match in the translation.
+1. Click the extension's icon, allow translation and pick your language.
+2. Play a YouTube video and turn subtitles on.
+3. Rest your mouse on a subtitle.
 
-![The words "blade" and "zwaard" highlighted in both lines](store/screenshot-2.png)
+## Features
 
-![Spanish subtitles translated into English](store/screenshot-3.png)
+| | |
+|---|---|
+| ![The same word highlighted in both lines](store/screenshot-2.png) | ![Spanish subtitles translated into English](store/screenshot-3.png) |
+| ![Choosing the language to translate into](store/screenshot-4.png) | ![The consent screen](store/screenshot-5.png) |
+
+- **Only when you want it.** No second subtitle track until you hover.
+- **Word matching.** Point at a word to find it in the translation.
+- **No waiting.** Lines are translated ahead of the video.
+- **44 languages**, with a second choice for subtitles already in the first.
+- Works with uploaded and auto-generated subtitles.
 
 ## Install
 
