@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 shell=$(ls -d "$HOME"/Library/Caches/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell | tail -1)
 shoot() { "$shell" --hide-scrollbars --allow-file-access-from-files --default-background-color=00000000 --window-size="$2" --screenshot="$PWD/../$3" "file://$PWD/$1" 2>/dev/null; }
-for n in 1 2 3 4; do shoot "images.html#s$n" 1280,800 "screenshot-$n.png"; done
+for n in 1 2 3 4 5; do shoot "images.html#s$n" 1280,800 "screenshot-$n.png"; done
 shoot images.html#tile 440,280 promo-small.png
 shoot images.html#marquee 1400,560 promo-marquee.png
 for n in 16 32 48 128; do
