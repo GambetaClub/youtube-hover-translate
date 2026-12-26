@@ -1,8 +1,15 @@
-<img src="store/source/logo.svg" alt="" width="72">
+<div align="center">
+
+![Hover Translate: point at a subtitle](store/promo-marquee.png)
 
 # Hover Translate for YouTube™
 
-Hover a subtitle on YouTube and its translation appears just above it. Other languages become English. English becomes Dutch.
+Hover a subtitle and its translation appears just above it.<br>
+Other languages become English. English becomes Dutch.
+
+**[Add to Chrome](https://chromewebstore.google.com/detail/hover-translate-for-youtu/bhdpceiemlghofinmapjadpioniddjie)** · [Privacy](PRIVACY.md)
+
+</div>
 
 ![Hovering an English subtitle shows the Dutch translation above it](store/screenshot-1.png)
 
@@ -10,7 +17,13 @@ Point at a word to highlight it and its match in the translation.
 
 ![The words "blade" and "zwaard" highlighted in both lines](store/screenshot-2.png)
 
-## Install from source
+![Spanish subtitles translated into English](store/screenshot-3.png)
+
+## Install
+
+Get it from the [Chrome Web Store](https://chromewebstore.google.com/detail/hover-translate-for-youtu/bhdpceiemlghofinmapjadpioniddjie).
+
+### From source
 
 1. Download this repository.
 2. Open `chrome://extensions` and turn on **Developer mode**.
