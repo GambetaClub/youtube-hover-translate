@@ -5,6 +5,7 @@ const bubble = document.createElement("div");
 bubble.className = "hover-translate";
 
 let allowed = false;
+let languages = DEFAULT_LANGUAGES;
 let track = { captions: [] };
 let pointer = { x: -1, y: -1, moved: false };
 let hovering = false;
@@ -104,27 +105,32 @@ async function translateAhead(current) {
   }
 }
 
+function startTrack(language, captions) {
+  const { to, fallback } = languages;
+  const target = language && (sameLanguage(language, to) ? fallback : to);
+  track = { language, target, captions };
+  replies.clear();
+  pending.clear();
+  translateAhead(track);
+}
+
 window.addEventListener("message", ({ source, data }) => {
   if (source !== window || !data?.subtitleTrack) return;
   const { searchParams } = new URL(data.subtitleTrack.url, location.origin);
   const language = searchParams.get("tlang") ?? searchParams.get("lang");
-  track = {
-    target: language.split("-")[0] === "en" ? "nl" : "en",
-    captions: captionsOnScreen(JSON.parse(data.subtitleTrack.body).events ?? []),
-  };
-  replies.clear();
-  translateAhead(track);
+  startTrack(language, captionsOnScreen(JSON.parse(data.subtitleTrack.body).events ?? []));
 });
 
-function applyConsent(consent) {
+function applySettings({ consent, to, fallback }) {
   allowed = consent === true;
-  if (allowed) translateAhead(track);
+  languages = { to, fallback };
+  startTrack(track.language, track.captions);
 }
 
-chrome.storage.local.get("consent").then(({ consent }) => applyConsent(consent));
-chrome.storage.onChanged.addListener(({ consent }) => {
-  if (consent) applyConsent(consent.newValue);
-});
+const settings = { consent: false, ...DEFAULT_LANGUAGES };
+const loadSettings = () => chrome.storage.local.get(settings).then(applySettings);
+loadSettings();
+chrome.storage.onChanged.addListener(loadSettings);
 
 function nearestCaption(shown) {
   const now = playbackTime();

@@ -1,3 +1,5 @@
+importScripts("languages.js");
+
 async function translateTo(target, lines) {
   const query = new URLSearchParams({ client: "gtx", sl: "auto", tl: target, format: "html" });
   const body = new URLSearchParams(lines.map((line) => ["q", line]));
@@ -13,8 +15,9 @@ async function translateTo(target, lines) {
 
 async function translate({ lines, target }) {
   if (target) return translateTo(target, lines);
-  const [english, dutch] = await Promise.all([translateTo("en", lines), translateTo("nl", lines)]);
-  return english.source === "en" ? dutch : english;
+  const { to, fallback } = await chrome.storage.local.get(DEFAULT_LANGUAGES);
+  const reply = await translateTo(to, lines);
+  return sameLanguage(reply.source, to) ? translateTo(fallback, lines) : reply;
 }
 
 chrome.runtime.onMessage.addListener((request, _sender, sendResponse) => {

@@ -8,7 +8,7 @@
 
 Hover a subtitle on YouTube and its translation appears just above it.
 
-Other languages become English. English becomes Dutch.
+Subtitles are translated into the language you choose (English by default). Subtitles already in that language are translated into your second choice (Dutch by default). Click the extension's icon to choose.
 
 - Point at a word to highlight it and its match in the translation.
 - Lines are translated ahead, so you rarely wait for one.
@@ -25,7 +25,7 @@ Screenshots: Sintel, (c) Blender Foundation, durian.blender.org, CC BY 3.0.
 # Privacy tab
 
 **Single purpose:** Translate YouTube subtitles when the user hovers them.
-**storage:** Remembers whether the user allowed translation.
+**storage:** Remembers whether the user allowed translation and which languages they chose.
 **Host permission, translate.googleapis.com:** Sends subtitle text to Google Translate and receives the translation.
 **Host permission, www.youtube.com:** Reads the subtitles of the video and shows the translation above them.
 **Remote code:** No.
